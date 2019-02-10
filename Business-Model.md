@@ -1,6 +1,6 @@
 # Freemium
 
-如果只看书，免费。在样张中要包含一个有一些分量的idea的全部服务，包括Suggested Procedure, Prototype和
+如果只看书，免费。在样张中要包含一个有一些分量的idea的全部服务，包括Suggested Procedure, Prototype。
 
 如果需要加入Slack/微信群，需要一次性付一个基础费用（$39.99）。
 
